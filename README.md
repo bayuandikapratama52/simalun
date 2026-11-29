@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # SIMALUN — Sistem Manajemen Azka Laundry
 
 [![CI](https://github.com/Ardinta19/simalun/actions/workflows/ci.yml/badge.svg)](https://github.com/Ardinta19/simalun/actions/workflows/ci.yml)
@@ -229,3 +230,6 @@ Studi kasus: Azka Laundry, Jl. Mayang Mangurai, Kota Baru, Jambi.
 
 Kode aplikasi ini dirilis di bawah lisensi MIT.
 Aset (logo, foto, identitas Azka Laundry) tetap milik pemilik usaha.
+=======
+# simalun
+>>>>>>> 559a0b8d9744a5ad7aed5af1741b08b02209655a
